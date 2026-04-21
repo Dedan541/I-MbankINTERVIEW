@@ -1,0 +1,26 @@
+test case1: Verify successful API response (Basic Request)
+Request: GET /api/
+Expected Status Code: 200
+
+Test case 2: Verify API returns specified number of users
+Request: GET /api/?results=5
+Expected Status Code: 200
+
+
+Test case 3: Validate handling of invalid parameter value
+Request: GET /api/?results=abc
+Expected Status Code: 400 (or default fallback behavior)
+
+
+Test case 4: Validate handling of unsupported query parameter
+Request: GET /api/?invalidParam=123
+Expected Status Code: 200
+
+Test case 5: Validate API behavior with large result set (Edge Case)
+Request: GET /api/?results=5000
+Expected Status Code: 200 or 413 (Payload Too Large)
+
+
+Test case6: Validate API behavior with zero results (Edge Case)
+Request: GET /api/?results=0
+Expected Status Code: 200
