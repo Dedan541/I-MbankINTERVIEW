@@ -1,0 +1,80 @@
+Task 1. write 5 functional test cases
+Test case 1.
+   Verify user ability to log in successfully
+test steps
+    -enter valid email
+    -enter valid password
+    -click log in
+expected 
+    user get a success message and is directed to the landing page
+
+Test case 2
+   Verify login button Click functionality
+test steps
+   Enter valid username and password
+   click the login button
+expected
+   the login button should validate the request and redirect user
+
+Test case 3 
+   Verify email input field allows only correct email format
+test step
+   Enter a valid email format
+   click the next inputfield (password field)
+expected 
+    no validation error is shown and email is accepted
+
+Test case 4
+password input field
+
+steps
+enter password
+
+expected
+characters are masked
+input is accepted
+
+Test case 5
+navigation after login
+steps
+login successfull
+expected
+correct landing page loads
+session is created
+
+Task 2 Write 3 negative test cases
+ test case 1
+ invalid email format
+ steps
+ enter invalid email format
+ enter correct passowrd
+ click login
+ expected
+ validation error
+
+ test case 2
+ empty fields
+ steps
+ leave meail and password empty
+ click login
+
+ expected
+ error message displayed the fields are highlighted
+test case 3
+incorrect credentials
+enter valid emal
+enter wrong password
+click login
+expected
+error message- invalid email or password no login
+
+++
+task 3 Possible bugs
+login button not responding
+click does nothing
+no validation of email format
+system accept wron emails
+passord visible and is not masked
+
+
+
